@@ -1,0 +1,37 @@
+aegis Commercial Licence
+
+Copyright (c) 2026 Ilyass Emssaad. All rights reserved.
+
+This software and its documentation (the "Software") are proprietary. The
+source code is published so that prospective customers can inspect it. Being
+able to read it does not give anyone the right to use it.
+
+1. Evaluation. You may download, build and run the Software for up to 30 days,
+   on synthetic or test data only, for the sole purpose of deciding whether to
+   buy a licence or a service from the copyright holder.
+
+2. Everything else needs a written agreement. Any other use, including use on
+   production or customer data, use to provide services to others, copying,
+   modification for distribution, sublicensing, resale or hosting the Software
+   for third parties, requires a separate written licence or services agreement
+   signed by the copyright holder.
+
+3. No other rights. No licence is granted by implication, estoppel or
+   otherwise. All rights not expressly granted are reserved. You may not remove
+   or alter this notice or any copyright notice in the Software.
+
+4. Third-party components. Third-party libraries that the Software depends on
+   remain under their own licences.
+
+5. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO
+   EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+6. Termination. The evaluation right ends automatically after 30 days, or at
+   once if you breach this licence. On termination you must stop using and
+   delete all copies of the Software.
+
+Licensing enquiries: open an issue labelled "sales" on the Software's GitHub
+repository, or contact the copyright holder directly.
