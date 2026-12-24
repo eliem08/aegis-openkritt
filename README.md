@@ -16,6 +16,25 @@ artifacts are implemented and tested. Live production approval still requires
 reviewed image/binary pins, a running Docker host, a private OAST endpoint, and
 the executable drills in [PRODUCTION.md](PRODUCTION.md).
 
+
+## For buyers
+
+**Who it's for:** in-house application-security and red teams that test their **own** attack surface, and security
+consultancies running authorized engagements, who want an agent's speed without giving up control over what it touches.
+
+**What makes it different:** every action the planner proposes passes a deterministic policy gate before it runs. Scope
+is enforced at the network layer, nothing active runs without a signed authorization for the exact target, a kill
+switch stops everything, every decision lands in an append-only audit trail, and findings are only submitted by a human.
+
+**How it is sold:** a supervised pilot on one authorized program or internal application, then an annual licence for a
+self-hosted deployment. The pilot runbook is in [PILOT.md](PILOT.md) and the deployment requirements in
+[PRODUCTION.md](PRODUCTION.md).
+[Request a pilot conversation](https://github.com/eliem08/aegis-openkritt/issues/new?title=aegis%20pilot&labels=sales).
+
+**Licence:** proprietary. You may evaluate aegis for 30 days against systems you own or are explicitly authorized to
+test, on test data. Any other use needs a written agreement. See [LICENSE](LICENSE). aegis must only be used against
+targets covered by a written authorization.
+
 ---
 
 ## What it enforces
